@@ -6,6 +6,11 @@
 ## About
 VT Kounter is designed to help video operators see a nice, large, clear countdown timer for the current video playout. It can also send that timer information to OBS - this is useful for remote productions where you might use OBS to create a 'presenter return' style layout.
 
+## Screenshots
+Nice clear and large display that goes yellow at 30 seconds out, and red at 10 seconds.The optional progress bar gives you the bigger picture. And it can also show you the file or cue name too. We currently support QLab and Mitti, as these are our preferred options, but we're looking to add more.
+
+
+
 ### Supported applications
 - Qlab 4
 - Qlab 5
