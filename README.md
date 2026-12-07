@@ -9,7 +9,9 @@ VT Kounter is designed to help video operators see a nice, large, clear countdow
 ## Screenshots
 Nice clear and large display that goes yellow at 30 seconds out, and red at 10 seconds.The optional progress bar gives you the bigger picture. And it can also show you the file or cue name too. We currently support QLab and Mitti, as these are our preferred options, but we're looking to add more.
 
-![GUI Time Remaning](assets/VT Kounter#1.png)
+![Windows - VT Kounter](/assets/VT%20Kounter%231.png)  ![Simple Configuration](/assets/VT%20Kounter%232.png) 
+
+![Send the timer information to a text object in OBS](/assets/VT%20Kounter%233.png)
 
 
 ### Supported applications
